@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090909">
+  <title>ECO FASHION — Wear Your Story</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="eco-intro" aria-label="ECO FASHION introduction">
+    <div class="intro-orbit orbit-one"></div>
+    <div class="intro-orbit orbit-two"></div>
+    <div class="intro-center">
+      <div class="chrome-emblem"><span>E</span><b>X</b></div>
+      <div class="intro-wordmark"><span>ECO</span><strong>FASHION</strong></div>
+      <p>WEAR YOUR STORY</p>
+      <div class="intro-loader"><i></i></div>
+      <small>EST. 2026 · SOUTH INDIA</small>
+    </div>
+    <div class="intro-shine"></div>
+  </div>
+
+<!-- FLOATING ECO BUDDY ROBOT -->
+<div class="eco-corner-robot" id="ecoCornerRobot">
+  <div class="corner-speech" id="cornerSpeech">
+    Hey! I'm watching you! 😎
+  </div>
+
+  <div class="corner-robot" id="cornerRobot">
+    <div class="corner-antenna"><span></span></div>
+
+    <div class="corner-head">
+      <div class="corner-face">
+        <div class="corner-eyes">
+          <span class="corner-eye"><i></i></span>
+          <span class="corner-eye"><i></i></span>
+        </div>
+        <div class="corner-mouth"></div>
+      </div>
+    </div>
+
+    <div class="corner-body">
+      <span>ECO</span>
+      <i></i>
+    </div>
+
+    <div class="corner-arm left"></div>
+    <div class="corner-arm right" id="cornerArm"></div>
+  </div>
+</div>
+
+
+  <div class="announcement">MADE FOR EVERYDAY MOVEMENT <span>✦</span> FREE DELIVERY ON ORDERS ABOVE ₹1,999</div>
+
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="ECO FASHION home">
+      <span class="brand-mark">E<span>X</span></span>
+      <span class="brand-name">ECO<span>FASHION</span><small>WEAR YOUR STORY</small></span>
+    </a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a class="active" href="#home">Home</a>
+      <a href="#shop">Shop</a>
+      <a href="#shop" data-category-link="Men">Men</a>
+      <a href="#shop" data-category-link="Women">Women</a>
+      <a href="#shop" data-category-link="Kids">Kids</a>
+      <a href="#shop" data-category-link="Shoes">Shoes</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-btn" id="themeToggle">◐</button>
+      <button class="icon-btn" id="accountBtn">♙</button>
+      <button class="icon-btn wishlist-head" id="wishlistBtn">♡ <span id="wishlistCount">0</span></button>
+      <button class="cart-link" id="cartBtn">BAG <span id="cartCount">0</span></button>
+      <button class="menu-toggle" id="menuToggle">☰</button>
+    </div>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">✦ THE NEW SOUTH EDITION / 2026</p>
+        <h1>STYLE THAT<br><em>STAYS</em> WITH YOU.</h1>
+        <p class="hero-desc">Rooted in Tamil culture. Made for the streets. Discover everyday fashion with a little more character.</p>
+        <div class="hero-buttons">
+          <a class="btn btn-primary" href="#shop">EXPLORE COLLECTION ↗</a>
+          <a class="text-link" href="#story">OUR PHILOSOPHY ↗</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>100</strong><span>CURATED STYLES</span></div>
+          <div><strong>04</strong><span>CATEGORIES</span></div>
+          <div><strong>∞</strong><span>WAYS TO STYLE</span></div>
+        </div>
+      </div>
+      <div class="hero-art">
+        <img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=1200&q=85" alt="Contemporary street fashion">
+        <div class="hero-sticker">SOUTH<br>INDIA<br>✳</div>
+        <div class="hero-caption">DROP 01 — EVERYDAY ICONS</div>
+      </div>
+    </section>
+
+    <div class="ticker">GOOD FITS. GOOD FEELING. ✳ ROOTED IN THE SOUTH. ✳ MADE TO MOVE. ✳</div>
+
+    <section class="section category-section">
+      <div class="section-heading">
+        <div><p class="eyebrow">SHOP YOUR WAY</p><h2>THE <em>EDIT.</em></h2></div>
+        <p class="section-note">Find your fit, find your feeling.<br>Four collections. One point of view.</p>
+      </div>
+      <div class="category-grid">
+        <button class="category-tile" data-category-tile="Men"><img src="https://images.unsplash.com/photo-1516826957135-700dedea698c?auto=format&fit=crop&w=800&q=80" alt="Men's fashion"><span>01 / MEN <b>SHOP NOW ↗</b></span></button>
+        <button class="category-tile" data-category-tile="Women"><img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=800&q=80" alt="Women's fashion"><span>02 / WOMEN <b>SHOP NOW ↗</b></span></button>
+        <button class="category-tile" data-category-tile="Kids"><img src="https://images.unsplash.com/photo-1503919005314-30d93d07d823?auto=format&fit=crop&w=800&q=80" alt="Kids clothing"><span>03 / KIDS <b>SHOP NOW ↗</b></span></button>
+        <button class="category-tile" data-category-tile="Shoes"><img src="https://images.unsplash.com/photo-1549298916-b41d501d3772?auto=format&fit=crop&w=800&q=80" alt="Shoes"><span>04 / SHOES <b>SHOP NOW ↗</b></span></button>
+      </div>
+    </section>
+
+    <section class="section shop-section" id="shop">
+      <div class="section-heading">
+        <div><p class="eyebrow">FIND YOUR EVERYDAY</p><h2>THE <em>COLLECTION</em></h2></div>
+        <p class="section-note">100 styles. Your kind of statement.<br>Find the fit that feels like you.</p>
+      </div>
+      <div class="shop-toolbar">
+        <div class="filter-tabs" id="filterTabs">
+          <button class="filter-tab active" data-filter="All">ALL</button>
+          <button class="filter-tab" data-filter="Men">MEN</button>
+          <button class="filter-tab" data-filter="Women">WOMEN</button>
+          <button class="filter-tab" data-filter="Kids">KIDS</button>
+          <button class="filter-tab" data-filter="Shoes">SHOES</button>
+        </div>
+        <div class="toolbar-right">
+          <label class="search-box"><span>⌕</span><input id="searchInput" type="search" placeholder="Search styles..." autocomplete="off"></label>
+          <select id="sortSelect">
+            <option value="featured">Featured</option>
+            <option value="low">Price: Low to High</option>
+            <option value="high">Price: High to Low</option>
+            <option value="rating">Top Rated</option>
+          </select>
+        </div>
+      </div>
+      <div class="filter-row">
+        <label>PRICE
+          <select id="priceFilter">
+            <option value="all">All prices</option>
+            <option value="0-999">Under ₹1,000</option>
+            <option value="1000-1999">₹1,000–₹1,999</option>
+            <option value="2000-4999">₹2,000–₹4,999</option>
+            <option value="5000-99999">₹5,000+</option>
+          </select>
+        </label>
+        <label>SIZE
+          <select id="sizeFilter">
+            <option value="all">All sizes</option>
+            <option>S</option><option>M</option><option>L</option>
+            <option>XL</option><option>XXL</option>
+            <option>UK 6</option><option>UK 7</option><option>UK 8</option>
+            <option>UK 9</option><option>UK 10</option>
+          </select>
+        </label>
+        <button id="clearFilters" class="clear-btn">CLEAR FILTERS ×</button>
+        <span id="resultCount" class="result-count"></span>
+      </div>
+      <div class="product-grid" id="productGrid" aria-live="polite"></div>
+      <div class="pagination">
+        <button id="prevPage" class="page-btn" disabled>← PREVIOUS</button>
+        <span id="pageInfo">PAGE 1</span>
+        <button id="nextPage" class="page-btn">NEXT →</button>
+      </div>
+    </section>
+
+    <section class="editorial" id="story">
+      <div class="editorial-image"><img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=1100&q=85" alt="Fashion edit"></div>
+      <div class="editorial-copy">
+        <p class="eyebrow">A LITTLE ABOUT US</p>
+        <h2>LOCAL ROOTS.<br><em>GLOBAL ENERGY.</em></h2>
+        <p>From the colours of our streets to the comfort of everyday cotton, ECO FASHION celebrates personal style with a South Indian point of view.</p>
+        <a class="btn btn-outline" href="#footer">SAY HELLO ↗</a>
+      </div>
+    </section>
+
+    <section class="newsletter">
+      <p class="eyebrow">THE GOOD STUFF, FIRST</p>
+      <h2>GET IN THE <em>LOOP.</em></h2>
+      <p>New drops, fresh fits and updates from ECO FASHION.</p>
+      <form id="newsletterForm">
+        <input type="email" required placeholder="Your email address">
+        <button class="btn btn-primary">SUBSCRIBE ↗</button>
+      </form>
+      <small id="newsletterMsg"></small>
+    </section>
+  </main>
+
+  <footer class="footer" id="footer">
+    <div>
+      <a class="brand" href="#"><span class="brand-mark">E<span>X</span></span><span class="brand-name">ECO<span>FASHION</span><small>WEAR YOUR STORY</small></span></a>
+      <p>Style with roots. Made for your everyday.</p>
+    </div>
+    <div><b>EXPLORE</b><a href="#shop">Shop all</a><a href="#shop" data-category-link="Men">Men</a><a href="#shop" data-category-link="Women">Women</a><a href="#shop" data-category-link="Kids">Kids</a><a href="#shop" data-category-link="Shoes">Shoes</a></div>
+    <div>
+      <b>YOUR ACCOUNT</b>
+      <button class="footer-action" id="footerAccount">Login / Register</button>
+      <button class="footer-action" id="footerOrders">My orders</button>
+      <button class="footer-action" id="footerWishlist">Wishlist</button>
+    </div>
+    <div>
+      <b>CONTACT</b><p>Santhosh</p>
+      <a href="mailto:santhosh@gmail.com">santhosh@gmail.com</a>
+      <a href="tel:9345137781">9345137781</a>
+    </div>
+    <div class="footer-bottom">© 2026 ECO FASHION. STUDENT PROJECT DEMO. <span>MADE IN TAMIL NADU ✳</span></div>
+  </footer>
+
+<section class="store-map-section section-shell reveal" id="store-location">
+  <div class="section-heading">
+    <div>
+      <p class="eyebrow">FIND OUR STORE</p>
+      <h2>MEET US IN <em>THIRUMAYAM.</em></h2>
+    </div>
+    <p class="section-note">
+      Your local style destination.<br>
+      Visit ECO FASHION STORE.
+    </p>
+  </div>
+
+  <div class="eco-map-card">
+    <iframe
+      src="https://www.google.com/maps?q=Thirumayam%2C%20Tamil%20Nadu%2C%20India&output=embed"
+      title="ECO FASHION Store location in Thirumayam"
+      loading="lazy"
+      allowfullscreen
+      referrerpolicy="no-referrer-when-downgrade">
+    </iframe>
+    <div class="eco-map-overlay">
+      <span class="map-star">✦</span>
+      <div>
+        <strong>ECO FASHION STORE</strong>
+        <small>Thirumayam, Tamil Nadu, India</small>
+      </div>
+    </div>
+  </div>
+
+  <div class="eco-map-bottom">
+    <div>
+      <span class="eyebrow">COME VISIT US</span>
+      <h3>ECO FASHION</h3>
+      <p>THIRUMAYAM · TAMIL NADU · INDIA</p>
+    </div>
+
+    <a
+      class="eco-directions"
+      href="https://maps.app.goo.gl/CEYtLftXpeyetdeb6"
+      target="_blank"
+      rel="noopener noreferrer">
+      GET DIRECTIONS <span>↗</span>
+    </a>
+  </div>
+</section>
+  
+
+  <div class="overlay" id="overlay"></div>
+  <aside class="drawer" id="drawer" aria-label="Shopping panel">
+    <div class="panel-head"><h2 id="drawerTitle">YOUR BAG</h2><button class="close-btn" data-close>×</button></div>
+    <div id="drawerContent" class="panel-content"></div>
+  </aside>
+  <div class="modal-wrap" id="modalWrap" role="dialog" aria-modal="true" aria-label="Product details">
+    <div class="modal"><button class="close-btn modal-close" data-close>×</button><div id="modalContent"></div></div>
+  </div>
+  <div class="toast" id="toast" role="status"></div>
+
+  <script src="products.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
